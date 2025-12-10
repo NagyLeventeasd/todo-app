@@ -13,7 +13,7 @@ function App() {
       return stored ? JSON.parse(stored) : []
     } catch (error) {
       console.log(`Hiba a localstorage beolvasásakor: ${error}`)
-      return[]
+      return []
     }
   })
 
